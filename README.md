@@ -34,7 +34,7 @@ writing maintainable, scalable test suites rather than one-off scripts.
 
 ### 📫 Reach me
 - LinkedIn: [https://www.linkedin.com/in/shwetamehra]
-- Email: smehra2101-qa@github.com
+- Email: smehra2101@gmail.com
 
 ---
 *Actively building out this profile with new automation projects — check back for updates.*
